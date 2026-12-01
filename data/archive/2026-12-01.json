@@ -1,8 +1,35 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T08:38+09:00",
+ "generated_at": "2026-12-01T13:34+09:00",
  "source": "금융감독원 전자공시시스템(DART) 오늘의 공시",
  "source_url": "https://dart.fss.or.kr/dsac001/mainAll.do",
- "total_disclosures": 36,
- "items": []
+ "total_disclosures": 177,
+ "items": [
+  {
+   "time": "09:57",
+   "corp": "SK하이닉스",
+   "corp_code": "00164779",
+   "market": "유가",
+   "report": "조회공시요구(풍문또는보도)",
+   "correction": false,
+   "rcpNo": "20261201800250",
+   "filer": "유가증권시장본부",
+   "group": "에스케이",
+   "cat": "biz",
+   "owner": false
+  },
+  {
+   "time": "09:06",
+   "corp": "삼성중공업",
+   "corp_code": "00126478",
+   "market": "유가",
+   "report": "단일판매ㆍ공급계약체결",
+   "correction": false,
+   "rcpNo": "20261201800196",
+   "filer": "삼성중공업",
+   "group": "삼성",
+   "cat": "biz",
+   "owner": false
+  }
+ ]
 }
