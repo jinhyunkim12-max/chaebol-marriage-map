@@ -1,8 +1,61 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T10:04+09:00",
+ "generated_at": "2026-12-10T13:58+09:00",
  "source": "금융감독원 전자공시시스템(DART) 오늘의 공시",
  "source_url": "https://dart.fss.or.kr/dsac001/mainAll.do",
- "total_disclosures": 98,
- "items": []
+ "total_disclosures": 392,
+ "items": [
+  {
+   "time": "13:35",
+   "corp": "이마트",
+   "corp_code": "00872984",
+   "market": "유가",
+   "report": "타법인주식및출자증권취득결정",
+   "correction": false,
+   "rcpNo": "20261210800287",
+   "filer": "이마트",
+   "group": "신세계",
+   "cat": "deal",
+   "owner": false
+  },
+  {
+   "time": "12:58",
+   "corp": "GST",
+   "corp_code": "00540863",
+   "market": "코스닥",
+   "report": "주식등의대량보유상황보고서(약식)",
+   "correction": false,
+   "rcpNo": "20261210000204",
+   "filer": "FILLIMITED",
+   "group": "지에스",
+   "cat": "stake",
+   "owner": false
+  },
+  {
+   "time": "10:38",
+   "corp": "에스케이에어코어",
+   "corp_code": "01979071",
+   "market": "기타",
+   "report": "유상증자결정",
+   "correction": false,
+   "rcpNo": "20261210000131",
+   "filer": "에스케이에어코어",
+   "group": "에스케이",
+   "cat": "biz",
+   "owner": false
+  },
+  {
+   "time": "10:27",
+   "corp": "한화오션",
+   "corp_code": "00111704",
+   "market": "유가",
+   "report": "단일판매ㆍ공급계약체결",
+   "correction": false,
+   "rcpNo": "20261210800145",
+   "filer": "한화오션",
+   "group": "한화",
+   "cat": "biz",
+   "owner": false
+  }
+ ]
 }
