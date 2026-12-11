@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T12:48+09:00",
+ "source": "금융감독원 전자공시시스템(DART) 오늘의 공시",
+ "source_url": "https://dart.fss.or.kr/dsac001/mainAll.do",
+ "total_disclosures": 390,
+ "items": [
+  {
+   "time": "11:18",
+   "corp": "POSCO홀딩스",
+   "corp_code": "00155319",
+   "market": "유가",
+   "report": "타법인주식및출자증권취득결정(자율공시)",
+   "correction": true,
+   "rcpNo": "20261211800322",
+   "filer": "POSCO홀딩스",
+   "group": "포스코",
+   "cat": "deal",
+   "owner": false
+  },
+  {
+   "time": "10:57",
+   "corp": "한화모멘텀",
+   "corp_code": "01857593",
+   "market": "기타",
+   "report": "유상증자결정",
+   "correction": false,
+   "rcpNo": "20261211000135",
+   "filer": "한화모멘텀",
+   "group": "한화",
+   "cat": "biz",
+   "owner": false
+  }
+ ]
+}
