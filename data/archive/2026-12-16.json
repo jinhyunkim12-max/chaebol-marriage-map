@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T13:51+09:00",
+ "source": "금융감독원 전자공시시스템(DART) 오늘의 공시",
+ "source_url": "https://dart.fss.or.kr/dsac001/mainAll.do",
+ "total_disclosures": 710,
+ "items": [
+  {
+   "time": "11:28",
+   "corp": "HD한국조선해양",
+   "corp_code": "00164830",
+   "market": "유가",
+   "report": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "correction": true,
+   "rcpNo": "20261216800469",
+   "filer": "HD한국조선해양",
+   "group": "HD현대",
+   "cat": "biz",
+   "owner": false
+  },
+  {
+   "time": "11:20",
+   "corp": "HD현대중공업",
+   "corp_code": "01390344",
+   "market": "유가",
+   "report": "단일판매ㆍ공급계약체결",
+   "correction": true,
+   "rcpNo": "20261216800451",
+   "filer": "HD현대중공업",
+   "group": "HD현대",
+   "cat": "biz",
+   "owner": false
+  },
+  {
+   "time": "10:57",
+   "corp": "HLB이노베이션",
+   "corp_code": "00155586",
+   "market": "코스닥",
+   "report": "주식등의대량보유상황보고서(일반)",
+   "correction": false,
+   "rcpNo": "20261216000096",
+   "filer": "HLB",
+   "group": "HL",
+   "cat": "stake",
+   "owner": false
+  },
+  {
+   "time": "09:49",
+   "corp": "에스케이인텔릭스서비스",
+   "corp_code": "00886659",
+   "market": "기타",
+   "report": "유상증자결정",
+   "correction": false,
+   "rcpNo": "20261216000058",
+   "filer": "에스케이인텔릭스서비스",
+   "group": "에스케이",
+   "cat": "biz",
+   "owner": false
+  },
+  {
+   "time": "09:04",
+   "corp": "고려아연",
+   "corp_code": "00102858",
+   "market": "유가",
+   "report": "주요사항보고서(소송등의제기)",
+   "correction": true,
+   "rcpNo": "20261216000019",
+   "filer": "고려아연",
+   "group": "영풍",
+   "cat": "biz",
+   "owner": false
+  },
+  {
+   "time": "07:34",
+   "corp": "고려아연",
+   "corp_code": "00102858",
+   "market": "유가",
+   "report": "주요사항보고서(소송등의제기)",
+   "correction": true,
+   "rcpNo": "20261216000001",
+   "filer": "고려아연",
+   "group": "영풍",
+   "cat": "biz",
+   "owner": false
+  }
+ ]
+}
